@@ -1,0 +1,12 @@
+{
+  "name": "pbl-program-intelligence",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n api,web -c green,blue \"npm run dev --prefix server\" \"npm run dev --prefix web\"",
+    "test": "npm test --prefix server",
+    "seed": "npm run seed --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
